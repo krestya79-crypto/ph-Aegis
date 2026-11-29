@@ -1,0 +1,172 @@
+[
+  {
+    "id": "MED-001",
+    "name": "Paracetamol (Panadol)",
+    "active_ingredient": "Paracetamol",
+    "strength": "500mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Demo Lab",
+    "usage": "Used to reduce pain and fever.",
+    "warning": "Do not exceed the total daily dose because of liver toxicity risk.",
+    "drug_key": "Paracetamol (Panadol)",
+    "url": "https://ph-aegis.local/medicine/MED-001",
+    "qr_samples": [
+      "MED-001",
+      "Paracetamol (Panadol)",
+      "https://ph-aegis.local/medicine/MED-001"
+    ]
+  },
+  {
+    "id": "MED-002",
+    "name": "Ibuprofen (Brufen)",
+    "active_ingredient": "Ibuprofen",
+    "strength": "400mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Demo Lab",
+    "usage": "Used for pain, inflammation, and fever.",
+    "warning": "Take with food when possible to reduce stomach irritation.",
+    "drug_key": "Ibuprofen (Brufen)",
+    "url": "https://ph-aegis.local/medicine/MED-002",
+    "qr_samples": [
+      "MED-002",
+      "Ibuprofen (Brufen)",
+      "https://ph-aegis.local/medicine/MED-002"
+    ]
+  },
+  {
+    "id": "MED-003",
+    "name": "Warfarin (Coumadin)",
+    "active_ingredient": "Warfarin",
+    "strength": "5mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Demo Lab",
+    "usage": "Anticoagulant used to reduce blood clot formation.",
+    "warning": "High bleeding risk. INR monitoring is required.",
+    "drug_key": "Warfarin (Coumadin)",
+    "url": "https://ph-aegis.local/medicine/MED-003",
+    "qr_samples": [
+      "MED-003",
+      "Warfarin (Coumadin)",
+      "https://ph-aegis.local/medicine/MED-003"
+    ]
+  },
+  {
+    "id": "MED-004",
+    "name": "Amoxicillin",
+    "active_ingredient": "Amoxicillin",
+    "strength": "500mg",
+    "dosage_form": "Capsule",
+    "manufacturer": "ph.Aegis Demo Lab",
+    "usage": "Antibiotic used for common bacterial infections.",
+    "warning": "Review allergy history before prescribing or dispensing.",
+    "drug_key": "Amoxicillin",
+    "url": "https://ph-aegis.local/medicine/MED-004",
+    "qr_samples": [
+      "MED-004",
+      "Amoxicillin",
+      "https://ph-aegis.local/medicine/MED-004"
+    ]
+  },
+  {
+    "id": "MED-005",
+    "name": "Metformin (Cidophage)",
+    "active_ingredient": "Metformin",
+    "strength": "850mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Demo Lab",
+    "usage": "Used to support blood glucose control in type 2 diabetes.",
+    "warning": "Take with meals to reduce gastrointestinal side effects.",
+    "drug_key": "Metformin (Cidophage)",
+    "url": "https://ph-aegis.local/medicine/MED-005",
+    "qr_samples": [
+      "MED-005",
+      "Metformin (Cidophage)",
+      "https://ph-aegis.local/medicine/MED-005"
+    ]
+  },
+  {
+    "id": "MED-006",
+    "name": "Atorvastatin (Lipitor)",
+    "active_ingredient": "Atorvastatin Calcium",
+    "strength": "20mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Clinical Lab",
+    "usage": "HMG-CoA reductase inhibitor for lipid management and cardiovascular risk reduction.",
+    "warning": "Avoid large amounts of grapefruit juice (> 1 quart daily). Report unexplained muscle pain.",
+    "drug_key": "Atorvastatin (Lipitor)",
+    "url": "https://ph-aegis.local/medicine/MED-006",
+    "qr_samples": [
+      "MED-006",
+      "Atorvastatin (Lipitor)",
+      "https://ph-aegis.local/medicine/MED-006"
+    ]
+  },
+  {
+    "id": "MED-007",
+    "name": "Simvastatin (Zocor)",
+    "active_ingredient": "Simvastatin",
+    "strength": "20mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Clinical Lab",
+    "usage": "Statin medication for hypercholesterolemia.",
+    "warning": "Grapefruit juice is strictly contraindicated. Extreme rhabdomyolysis risk.",
+    "drug_key": "Simvastatin (Zocor)",
+    "url": "https://ph-aegis.local/medicine/MED-007",
+    "qr_samples": [
+      "MED-007",
+      "Simvastatin (Zocor)",
+      "https://ph-aegis.local/medicine/MED-007"
+    ]
+  },
+  {
+    "id": "MED-008",
+    "name": "Ciprofloxacin",
+    "active_ingredient": "Ciprofloxacin Hydrochloride",
+    "strength": "500mg",
+    "dosage_form": "Film-coated Tablet",
+    "manufacturer": "ph.Aegis Clinical Lab",
+    "usage": "Broad-spectrum fluoroquinolone antibacterial agent.",
+    "warning": "Take 2 hours before or 6 hours after dairy products or calcium supplements.",
+    "drug_key": "Ciprofloxacin",
+    "url": "https://ph-aegis.local/medicine/MED-008",
+    "qr_samples": [
+      "MED-008",
+      "Ciprofloxacin",
+      "https://ph-aegis.local/medicine/MED-008"
+    ]
+  },
+  {
+    "id": "MED-009",
+    "name": "Levothyroxine (Synthroid)",
+    "active_ingredient": "Levothyroxine Sodium",
+    "strength": "100mcg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Clinical Lab",
+    "usage": "Thyroid hormone replacement for hypothyroidism.",
+    "warning": "Take on empty stomach 30-60 min before breakfast or morning coffee with full glass of water.",
+    "drug_key": "Levothyroxine (Synthroid)",
+    "url": "https://ph-aegis.local/medicine/MED-009",
+    "qr_samples": [
+      "MED-009",
+      "Levothyroxine (Synthroid)",
+      "https://ph-aegis.local/medicine/MED-009"
+    ]
+  },
+  {
+    "id": "MED-010",
+    "name": "Digoxin (Lanoxin)",
+    "active_ingredient": "Digoxin",
+    "strength": "0.25mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "ph.Aegis Clinical Lab",
+    "usage": "Inotropic cardiac glycoside for heart failure and atrial fibrillation.",
+    "warning": "Narrow therapeutic index. Dose must be halved when initiating amiodarone.",
+    "drug_key": "Digoxin (Lanoxin)",
+    "url": "https://ph-aegis.local/medicine/MED-010",
+    "qr_samples": [
+      "MED-010",
+      "Digoxin (Lanoxin)",
+      "https://ph-aegis.local/medicine/MED-010"
+    ]
+  }
+]

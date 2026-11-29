@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: phaegis-clinical
+    runtime: docker
+    plan: free
+    region: frankfurt
+    envVars:
+      - key: PORT
+        value: "5000"
+      - key: PHAEGIS_DEBUG
+        value: "0"

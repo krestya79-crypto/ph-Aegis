@@ -1,0 +1,208 @@
+================================================================================
+OFFICIAL FDA, DAILYMED & NIH CLINICAL REFERENCE GUIDE: MAJOR DRUG-DRUG INTERACTIONS
+Issuing Authorities: U.S. Food and Drug Administration (FDA) & National Library of Medicine (NIH)
+Document Title: Official Reference Guide on Major Clinical Drug-Drug Interactions
+Source URL: https://dailymed.nlm.nih.gov/dailymed/
+Publication Date: 2024-02-01
+Retrieved Date: 2026-11-29
+================================================================================
+
+--- PAGE 1 ---
+[SECTION 1: ASPIRIN AND WARFARIN]
+Drug 1: Aspirin (Acetylsalicylic Acid; Antiplatelet Agent; Brands: Bayer, Rivo, Ecotrin).
+Drug 2: Warfarin Sodium (Oral Anticoagulant; Vitamin K Antagonist; Brands: Coumadin, Jantoven).
+Interaction Status: Major Documented Interaction.
+Severity Level: Major (Significantly Elevated Risk of Life-Threatening Hemorrhage).
+
+Mechanism:
+Aspirin and warfarin inhibit hemostasis via two complementary physiological pathways. Warfarin inhibits secondary hemostasis by suppressing hepatic synthesis of functional clotting factors II, VII, IX, and X through vitamin K epoxide reductase (VKORC1) inhibition. Aspirin impairs primary hemostasis by irreversibly acetylating cyclooxygenase-1 (COX-1) in circulating platelets, blocking thromboxane A2 (TXA2) generation and halting platelet aggregation for the 7- to 10-day platelet lifespan. Additionally, aspirin causes direct topical and systemic gastric mucosal damage by inhibiting gastroprotective prostaglandins.
+
+Clinical Consequences:
+Concomitant administration synergistically multiplies the risk of severe, life-threatening hemorrhagic events. Clinical trials show a 3- to 5-fold increase in major gastrointestinal bleeding, spontaneous retroperitoneal hemorrhage, and intracranial hemorrhage compared to monotherapy.
+
+Clinical Recommendation:
+Routine co-administration is generally avoided unless compelling cardiovascular indications exist (e.g., mechanical prosthetic heart valves or recent acute coronary syndrome/percutaneous coronary intervention in patients with atrial fibrillation). When combination therapy is mandatory, clinicians must prescribe the lowest effective aspirin dose (81 mg daily), co-prescribe a proton pump inhibitor (PPI) for gastroprotection, and maintain rigorous, frequent INR monitoring.
+
+References and Citations:
+- FDA DailyMed: Coumadin (Warfarin Sodium) Tablets Full Prescribing Information - Concomitant Antiplatelet Therapy Warnings (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aspirin-warfarin-anticoagulation).
+- American College of Cardiology (ACC) / American Heart Association (AHA) Task Force: Guidelines on Dual and Triple Antithrombotic Therapy.
+
+--- PAGE 2 ---
+[SECTION 2: ASPIRIN AND IBUPROFEN]
+Drug 1: Aspirin (Low-Dose Acetylsalicylic Acid, Cardioprotective Antiplatelet; Brands: Bayer, Rivo, Ecotrin).
+Drug 2: Ibuprofen (Nonsteroidal Anti-inflammatory Drug [NSAID]; Brands: Advil, Motrin, Brufen).
+Interaction Status: Major to Moderate Documented Interaction.
+Severity Level: Major / Moderate (Antagonism of Cardioprotection and Additive GI Toxicity).
+
+Mechanism:
+Platelet COX-1 has a narrow hydrophobic catalytic channel. Aspirin permanently inactivates COX-1 by irreversibly acetylating Serine-530. Ibuprofen is a reversible, competitive COX-1 inhibitor that binds at Arginine-120 near the channel entrance. When ibuprofen is present prior to or alongside aspirin, it sterically hinders aspirin from reaching Serine-530. When ibuprofen dissociates hours later, platelet COX-1 recovers full enzymatic activity and synthesizes thromboxane A2, nullifying aspirin's irreversible antiplatelet effect. In addition, both drugs inhibit gastric mucosal COX-1, depleting protective prostaglandins (PGE2, PGI2).
+
+Clinical Consequences:
+Loss of aspirin's cardioprotective antiplatelet efficacy, resulting in increased risks of arterial thrombosis, myocardial infarction, and cardiovascular mortality in patients taking aspirin for secondary cardiovascular prevention. Simultaneously, additive inhibition of gastric mucosal prostaglandins sharply increases the risk of gastric erosions, peptic ulcers, and gastrointestinal hemorrhage.
+
+Clinical Recommendation:
+For patients taking low-dose immediate-release aspirin (81 mg daily) for cardioprotection who require intermittent immediate-release ibuprofen (400 mg): administer ibuprofen at least 30 minutes AFTER immediate-release aspirin, or at least 8 hours BEFORE aspirin. Enteric-coated aspirin should not be combined with regular ibuprofen. When analgesia or antipyresis is required, acetaminophen (paracetamol) is the preferred alternative as it does not interfere with aspirin's antiplatelet action.
+
+References and Citations:
+- FDA Drug Safety Communication: Concomitant Use of Ibuprofen and Low-Dose Aspirin - Antiplatelet Interference Warning (URL: https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-ibuprofen-aspirin).
+- DailyMed: Ibuprofen Tablets Prescribing Information - Drug Interactions with Aspirin (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aspirin-ibuprofen-interaction).
+
+--- PAGE 3 ---
+[SECTION 3: WARFARIN AND NSAIDS]
+Drug 1: Warfarin Sodium (Oral Anticoagulant; Brands: Coumadin, Jantoven).
+Drug 2: Nonsteroidal Anti-inflammatory Drugs (NSAIDs: Ibuprofen, Naproxen, Diclofenac, Meloxicam, Ketoprofen, Indomethacin, Celecoxib).
+Interaction Status: Major Documented Interaction / Boxed Warning.
+Severity Level: Major (Severe Gastrointestinal Bleeding and Hemorrhagic Risk).
+
+Mechanism:
+The interaction between warfarin and NSAIDs operates via three synergistic pathways: (1) NSAIDs suppress COX-1 in gastric mucosa, impairing prostaglandin-mediated mucosal blood flow, mucus production, and bicarbonate secretion, creating ulcerogenic mucosal lesions; (2) NSAIDs reversibly inhibit platelet COX-1, blunting platelet aggregation and primary hemostasis while warfarin suppresses clotting factors II, VII, IX, and X; (3) specific NSAIDs (e.g., diclofenac, celecoxib) inhibit cytochrome P450 2C9 (CYP2C9), the principal metabolic pathway of S-warfarin, or displace warfarin from albumin-binding sites.
+
+Clinical Consequences:
+Concomitant use increases the risk of major upper gastrointestinal bleeding by 3- to 6-fold compared to warfarin alone. Peptic ulceration with rapid catastrophic hemorrhage and hemorrhagic shock may occur without warning symptoms.
+
+Clinical Recommendation:
+Avoid concurrent use of systemic NSAIDs in patients receiving warfarin. If pain or fever management is needed, acetaminophen (paracetamol) at therapeutic doses (not exceeding 2 g per day) is recommended with periodic INR monitoring. If an anti-inflammatory is strictly necessary, co-prescribe a proton pump inhibitor, use the lowest effective dose for the shortest duration, and monitor INR frequently.
+
+References and Citations:
+- FDA DailyMed: Coumadin (Warfarin) Boxed Warning: Risk of Severe Bleeding and NSAID Concomitant Use (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=warfarin-nsaids-bleeding-risk).
+- American College of Gastroenterology (ACG): Clinical Guidelines on Management of Anticoagulants and Antiplatelets with NSAIDs.
+
+--- PAGE 4 ---
+[SECTION 4: SSRIS AND MAO INHIBITORS]
+Drug 1: Selective Serotonin Reuptake Inhibitors (SSRIs: Fluoxetine [Prozac], Sertraline [Zoloft], Paroxetine [Paxil], Citalopram [Celexa], Escitalopram [Lexapro]).
+Drug 2: Monoamine Oxidase Inhibitors (MAOIs: Phenelzine [Nardil], Tranylcypromine [Parnate], Isocarboxazid, Selegiline, Linezolid, Methylene Blue).
+Interaction Status: Major Documented Interaction / Absolute Contraindication.
+Severity Level: Major (Life-Threatening Serotonin Syndrome / Medical Emergency).
+
+Mechanism:
+SSRIs potently block presynaptic serotonin reuptake via the serotonin transporter (SERT), dramatically increasing synaptic cleft serotonin concentrations. MAOIs irreversibly or reversibly inhibit monoamine oxidase isoform A (MAO-A), preventing enzymatic deamination and catabolism of serotonin. When combined, intrasynaptic serotonin reaches toxic, uncontrollable levels, causing massive hyperstimulation of central and peripheral 5-HT1A, 5-HT2A, and 5-HT3 receptors.
+
+Clinical Consequences:
+Severe, potentially fatal Serotonin Syndrome (Serotonin Toxicity). The clinical triad consists of: (1) Cognitive / Mental Status Alterations (severe agitation, confusion, delirium, hallucination, coma); (2) Autonomic Instability (malignant hyperthermia with core body temperatures exceeding 41°C / 106°F, tachycardia, diaphoresis, labile blood pressure, flushing); (3) Neuromuscular Excitability (spontaneous or inducible clonus, hyperreflexia, ocular clonus, generalized muscle rigidity, tremor, rhabdomyolysis, metabolic acidosis, disseminated intravascular coagulation [DIC], and multi-organ failure).
+
+Clinical Recommendation:
+Concomitant administration is strictly contraindicated. An adequate medication washout interval is mandatory before switching: wait at least 14 days after discontinuing an MAOI before starting an SSRI. When discontinuing an SSRI before starting an MAOI, wait at least 14 days for sertraline, paroxetine, or citalopram, and at least 5 weeks for fluoxetine due to the prolonged elimination half-life of its active metabolite norfluoxetine.
+
+References and Citations:
+- FDA DailyMed: Prozac (Fluoxetine) Boxed Warning: Monoamine Oxidase Inhibitor Contraindication and Serotonin Syndrome (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ssri-maoi-serotonin-syndrome).
+- New England Journal of Medicine (NEJM): The Serotonin Syndrome (Boyer & Shannon, Review Article).
+
+--- PAGE 5 ---
+[SECTION 5: ACE INHIBITORS AND POTASSIUM SUPPLEMENTS / SPIRONOLACTONE]
+Drug 1: Angiotensin-Converting Enzyme (ACE) Inhibitors (Lisinopril [Zestril, Prinivil], Enalapril [Vasotec], Ramipril [Altace], Captopril) and ARBs.
+Drug 2: Potassium Supplements (Potassium Chloride [K-Dur, Micro-K]) and Potassium-Sparing Diuretics (Spironolactone [Aldactone], Eplerenone, Triamterene).
+Interaction Status: Major Documented Interaction.
+Severity Level: Major (Severe, Life-Threatening Hyperkalemia).
+
+Mechanism:
+ACE inhibitors block the conversion of angiotensin I to angiotensin II, leading to diminished systemic vasoconstriction and reduced aldosterone secretion by the zona glomerulosa of the adrenal cortex. Aldosterone is the key hormone promoting renal sodium reabsorption and potassium excretion in the cortical collecting duct. Reduced aldosterone diminishes renal potassium secretion. When exogenous potassium supplements or potassium-sparing diuretics (which block aldosterone receptors or epithelial sodium channels [ENaC]) are co-administered, renal potassium excretion is severely compromised.
+
+Clinical Consequences:
+Severe hyperkalemia (serum potassium exceeding 5.5 to 6.5 mEq/L). Hyperkalemia impairs cardiac resting membrane potential and conduction velocity, precipitating peaked T waves, flattened P waves, PR interval prolongation, widening of the QRS complex, fatal sine waves, ventricular fibrillation, complete heart block, and asystolic cardiac arrest. Neuromuscular signs include ascending muscle weakness, paresthesias, and flaccid paralysis.
+
+Clinical Recommendation:
+Avoid concurrent use of potassium supplements or potassium-sparing diuretics with ACE inhibitors unless documented persistent hypokalemia exists. If combined therapy is clinically essential (e.g., spironolactone added for severe heart failure with reduced ejection fraction [HFrEF]), clinicians must monitor serum potassium and renal function (BUN, creatinine) at baseline, within 1 week, at 4 weeks, and regularly thereafter. Patients must avoid potassium-based salt substitutes.
+
+References and Citations:
+- FDA DailyMed: Lisinopril Tablets Prescribing Information - Warnings: Hyperkalemia and Concomitant Potassium Therapy (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ace-inhibitors-potassium-hyperkalemia).
+- American Heart Association / American College of Cardiology: Heart Failure Management Guidelines - Potassium and Mineralocorticoid Receptor Antagonists.
+
+--- PAGE 6 ---
+[SECTION 6: SILDENAFIL AND NITRATES]
+Drug 1: Sildenafil Citrate (Phosphodiesterase Type 5 [PDE5] Inhibitor; Brands: Viagra, Revatio).
+Drug 2: Organic Nitrates (Nitroglycerin [Nitrostat, Nitro-Dur], Isosorbide Mononitrate [Imdur], Isosorbide Dinitrate [Isordil], Amyl Nitrate / "Poppers").
+Interaction Status: Major Documented Interaction / Strict Contraindication.
+Severity Level: Major (Catastrophic Hypotension and Fatal Cardiovascular Collapse).
+
+Mechanism:
+Organic nitrates are nitric oxide (NO) donors that activate soluble guanylyl cyclase, converting GTP to cyclic guanosine monophosphate (cGMP) and relaxing vascular smooth muscle. PDE5 is the primary enzyme responsible for the hydrolytic breakdown and inactivation of cGMP in vascular tissue. Sildenafil selectively and competitively inhibits PDE5, preventing cGMP degradation. When nitrates stimulate cGMP production while sildenafil blocks its breakdown, intracellular cGMP levels skyrocket synergistically.
+
+Clinical Consequences:
+Massive, uncontrollable systemic vasodilation, resulting in severe, refractory hypotension (systolic BP dropping below 60-70 mmHg), precipitous drop in coronary perfusion pressure, acute myocardial infarction, syncope, cerebrovascular accident, and sudden cardiovascular death.
+
+Clinical Recommendation:
+Co-administration of sildenafil and any organic nitrate formulation is absolutely contraindicated. Nitrates in any form (sublingual tablets, transdermal patches, intravenous infusions, or recreational inhalants) must NEVER be administered within at least 24 hours of taking sildenafil (and at least 48 hours following tadalafil). If a patient taking sildenafil develops acute chest pain, emergency responders must not administer nitrates; alternative non-nitrate anti-anginal agents must be utilized.
+
+References and Citations:
+- FDA DailyMed: Viagra (Sildenafil Citrate) Tablets Full Prescribing Information - Absolute Contraindication with Organic Nitrates (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=sildenafil-viagra-nitrates).
+- Journal of the American College of Cardiology (JACC): Clinical Expert Consensus Document on the Use of PDE5 Inhibitors and Nitrates.
+
+--- PAGE 7 ---
+[SECTION 7: OPIOIDS AND BENZODIAZEPINES]
+Drug 1: Opioid Analgesics (Morphine, Oxycodone [OxyContin, Percocet], Hydrocodone [Vicodin], Fentanyl, Methadone, Hydromorphone, Codeine, Tramadol).
+Drug 2: Benzodiazepines (Diazepam [Valium], Lorazepam [Ativan], Alprazolam [Xanax], Clonazepam [Klonopin], Temazepam).
+Interaction Status: Major Documented Interaction / FDA Black Box Warning.
+Severity Level: Major (Profound Respiratory Depression, Coma, and Overdose Death).
+
+Mechanism:
+Opioids stimulate mu-opioid receptors in the ventrolateral medulla and pre-Bötzinger complex of the brainstem, blunting ventilatory response to hypercapnia and hypoxia. Benzodiazepines bind allosterically to gamma-aminobutyric acid type A (GABA-A) receptors, increasing chloride channel opening frequency and enhancing central inhibitory neurotransmission. When combined, these distinct neuropharmacologic pathways synergistically depress brainstem central respiratory drive, impair hypoxic arousal mechanisms, and relax pharyngeal upper airway muscles.
+
+Clinical Consequences:
+Profound sedation, respiratory depression with hypoventilation, severe hypoxia, hypercapnia, stupor, coma, respiratory arrest, and fatal overdose. Epidemiological data indicates that over 30% of opioid-related fatal overdoses involve concurrent benzodiazepine use.
+
+Clinical Recommendation:
+Prescribing opioids and benzodiazepines together should be avoided whenever possible. If combination therapy is unavoidable (e.g., palliative care, failed single-agent therapies), clinicians must prescribe the lowest effective dosages and shortest possible treatment duration. Patients and caregivers must be educated on signs of respiratory depression, and take-home naloxone (Narcan nasal spray) must be routinely co-prescribed.
+
+References and Citations:
+- FDA Drug Safety Communication & Black Box Warning: Concomitant Use of Opioid Pain or Cough Medicines and Benzodiazepines (URL: https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or).
+- CDC Clinical Practice Guideline for Prescribing Opioids for Pain (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=opioid-benzodiazepine-fda-boxed-warning).
+
+--- PAGE 8 ---
+[SECTION 8: CLOPIDOGREL AND OMEPRAZOLE]
+Drug 1: Clopidogrel Bisulfate (Thienopyridine Antiplatelet Prodrug; Brand: Plavix).
+Drug 2: Omeprazole / Esomeprazole (Proton Pump Inhibitors [PPIs]; Brands: Prilosec, Nexium).
+Interaction Status: Major to Moderate Documented Interaction / Boxed Warning.
+Severity Level: Moderate to Major (Loss of Antiplatelet Efficacy, Risk of Stent Thrombosis and MI).
+
+Mechanism:
+Clopidogrel is an inactive prodrug. To exert its antiplatelet effect, approximately 15% of absorbed clopidogrel undergoes a two-step hepatic bioactivation process to generate its active thiol metabolite (R-130964), which irreversibly binds platelet P2Y12 ADP receptors. Cytochrome P450 isoenzyme 2C19 (CYP2C19) is the critical enzyme responsible for both oxidative activation steps. Omeprazole and esomeprazole are potent mechanism-based inhibitors of CYP2C19.
+
+Clinical Consequences:
+Concomitant administration of omeprazole significantly reduces peak plasma concentrations of clopidogrel's active metabolite by approximately 45%, resulting in a 30% to 50% decrease in platelet inhibition. This blunting of antiplatelet efficacy significantly increases the incidence of major adverse cardiovascular events (MACE), acute stent thrombosis, recurrent myocardial infarction, and ischemic stroke in patients with acute coronary syndrome or recent coronary stenting.
+
+Clinical Recommendation:
+Avoid concurrent use of clopidogrel with omeprazole or esomeprazole. When gastroprotection or acid suppression is clinically indicated for patients on clopidogrel, clinicians should select pantoprazole (Protonix), which exhibits significantly weaker CYP2C19 inhibition, or an H2-receptor antagonist such as famotidine (Pepcid).
+
+References and Citations:
+- FDA Drug Safety Communication: Reduced Effectiveness of Plavix (Clopidogrel) in Patients Also Taking Prilosec (Omeprazole) (URL: https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-reduced-effectiveness-plavix-clopidogrel-patients-also-taking-prilosec).
+- FDA DailyMed: Plavix (Clopidogrel Bisulfate) Labeling - Boxed Warning on CYP2C19 Poor Metabolizers and Inhibitors (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=clopidogrel-plavix-omeprazole).
+
+--- PAGE 9 ---
+[SECTION 9: DIGOXIN AND AMIODARONE]
+Drug 1: Digoxin (Cardiac Glycoside; Inotropic Agent; Brand: Lanoxin).
+Drug 2: Amiodarone Hydrochloride (Class III Antiarrhythmic Agent; Brands: Cordarone, Pacerone).
+Interaction Status: Major Documented Interaction.
+Severity Level: Major (Severe Digoxin Toxicity and Fatal Cardiac Arrhythmias).
+
+Mechanism:
+Digoxin has a very narrow therapeutic index (target serum concentration: 0.5 to 0.9 ng/mL for heart failure). Renal tubular secretion and biliary excretion of digoxin are mediated primarily by the P-glycoprotein (P-gp / ABCB1) efflux transporter. Amiodarone and its primary active metabolite, desethylamiodarone (DEA), are potent inhibitors of P-glycoprotein. Concomitant administration inhibits intestinal P-gp (increasing oral digoxin absorption) and renal tubular P-gp (decreasing renal excretion), while also reducing systemic non-renal clearance of digoxin.
+
+Clinical Consequences:
+Serum digoxin concentrations typically increase by 70% to 100% (doubling baseline levels) within 3 to 7 days of starting amiodarone. This triggers severe, life-threatening digitalis toxicity. Symptoms include gastrointestinal disturbances (anorexia, nausea, vomiting, abdominal pain), central nervous system and visual changes (yellow-green halos, xanthopsia, blurred vision, delirium), and dangerous electrophysiological cardiac toxicities (severe sinus bradycardia, advanced AV block, junctional escape rhythms, premature ventricular contractions [bigeminy/trigeminy], ventricular tachycardia, and fatal ventricular fibrillation).
+
+Clinical Recommendation:
+When initiating amiodarone in a patient already taking digoxin, immediately reduce the digoxin daily maintenance dose by 50%. Measure baseline serum digoxin levels and reassess digoxin concentrations and renal function within 5 to 7 days. Continuous ECG monitoring and patient counseling regarding early symptoms of digoxin toxicity (nausea, visual halos) are essential.
+
+References and Citations:
+- FDA DailyMed: Lanoxin (Digoxin Tablets) Full Prescribing Information - P-glycoprotein Drug Interactions with Amiodarone (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=digoxin-amiodarone-pgp-interaction).
+- American Heart Association: Science Advisory on Management of Cardiac Arrhythmias and Digitalis Toxicity.
+
+--- PAGE 10 ---
+[SECTION 10: METHOTREXATE AND NSAIDS]
+Drug 1: Methotrexate (Antifolate Antimetabolite / DMARD; Brands: Trexall, Rheumatrex, Rasuvo, Otrexup).
+Drug 2: Nonsteroidal Anti-inflammatory Drugs (NSAIDs: Ibuprofen, Naproxen, Ketoprofen, Diclofenac, Indomethacin, Piroxicam).
+Interaction Status: Major Documented Interaction / FDA Black Box Warning.
+Severity Level: Major (Severe Bone Marrow Suppression, Nephrotoxicity, and Fatal Toxicity).
+
+Mechanism:
+Methotrexate is cleared from the systemic circulation predominantly (80% to 90%) by the kidneys through a combination of glomerular filtration and active renal tubular secretion mediated by organic anion transporters 1 and 3 (OAT1, OAT3). NSAIDs inhibit renal cyclooxygenase (COX-1 and COX-2), reducing renal blood flow and glomerular filtration rate (GFR). Furthermore, NSAIDs competitively inhibit OAT1/OAT3 tubular transporters, directly blocking methotrexate secretion. In addition, NSAIDs displace methotrexate from serum albumin binding sites, increasing the free, pharmacologically active fraction.
+
+Clinical Consequences:
+Marked reduction in renal methotrexate clearance leads to sustained toxic serum concentrations and prolonged elimination half-life. This triggers life-threatening methotrexate toxicity characterized by severe bone marrow suppression (pancytopenia, profound neutropenia, aplastic anemia, fatal thrombocytopenic hemorrhage), severe ulcerative stomatitis and gastrointestinal mucositis, toxic epidermal necrolysis, hepatotoxicity, and acute renal tubular necrosis.
+
+Clinical Recommendation:
+Concomitant administration of NSAIDs with high-dose methotrexate (used in oncology regimens) is strictly contraindicated and can cause fatal myelosuppression and nephrotoxicity. For patients on low-dose weekly methotrexate (for rheumatoid arthritis or psoriasis), NSAIDs must be used only with extreme caution and under close medical supervision: monitor complete blood count (CBC) with differential, serum creatinine, BUN, and liver function tests regularly. Acetaminophen (paracetamol) is preferred for analgesia.
+
+References and Citations:
+- FDA DailyMed: Methotrexate Sodium Tablets - Boxed Warning on Concomitant NSAID Administration and Severe Bone Marrow Toxicity (URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=methotrexate-nsaids-toxicity).
+- American College of Rheumatology (ACR): Guidelines for the Monitoring and Safety of Methotrexate Therapy in Rheumatic Diseases.

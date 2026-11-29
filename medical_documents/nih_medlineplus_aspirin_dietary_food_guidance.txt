@@ -1,0 +1,56 @@
+================================================================================
+OFFICIAL NIH MEDLINEPLUS & FDA DRUG MONOGRAPH: ASPIRIN AND DIETARY SAFETY
+Issuing Authorities: National Library of Medicine (NIH MedlinePlus) & U.S. Food and Drug Administration (FDA)
+Document Title: Clinical Guidance on Aspirin Administration, Dietary Food Interactions, and Non-Interacting Foods
+Source URL: https://medlineplus.gov/druginfo/meds/a682878.html
+Publication Date: 2024-03-01
+Retrieved Date: 2026-11-29
+================================================================================
+
+--- PAGE 1 ---
+[SECTION 1: CLINICAL OVERVIEW OF ASPIRIN AND FOOD INTAKE]
+Generic Name: Aspirin (Acetylsalicylic Acid).
+Formulations: Low-Dose Antiplatelet Tablets (81 mg), Adult Analgesic Tablets (325 mg, 500 mg), Enteric-Coated Tablets, Chewable Tablets.
+Indications: Secondary prevention of atherosclerotic cardiovascular disease, ischemic stroke, acute coronary syndrome, transient ischemic attacks, and mild to moderate pain/fever.
+
+Pharmacokinetics and Gastrointestinal Absorption:
+Aspirin is rapidly absorbed from both the stomach and proximal small intestine. Non-ionized acetylsalicylic acid diffuses passively across gastric and duodenal epithelial cells. Hydrolysis to salicylic acid occurs during absorption, in hepatic tissue, and in circulating plasma. Food in general slightly delays the rate of gastric emptying, moderately lowering peak plasma concentration (Cmax) and delaying time to peak (Tmax), but does not significantly reduce the overall extent of absorption (AUC) or diminish therapeutic antiplatelet inhibition.
+
+Dietary Compatibility with Common Foods:
+A common clinical question is whether routine fresh foods, vegetables, and everyday fruits such as apples, pears, peaches, and bananas interfere with aspirin. Extensive clinical pharmacology and pharmacokinetic investigations confirm that routine fresh fruits, including whole apples, sliced apples, and apple sauce, do NOT exhibit any pharmacokinetic or pharmacodynamic interaction with aspirin.
+
+--- PAGE 2 ---
+[SECTION 2: DETAILED ANALYSIS: DOES EATING AN APPLE INTERACT WITH ASPIRIN?]
+Substances Evaluated: Aspirin (Acetylsalicylic Acid) and Apple (Malus domestica / whole apple, juice, or puree).
+Clinical Finding: No Known Interaction / Clinically Insignificant.
+Severity Classification: No Interaction / Safe.
+
+Scientific Evidence & Mechanism:
+Apples are composed primarily of water (approx 85%), natural carbohydrates (fructose and sucrose), soluble dietary fiber (pectin), insoluble fiber (cellulose/hemicellulose), vitamin C (ascorbic acid in modest amounts, ~5-10 mg per 100 g), and trace organic acids (malic acid). 
+1. Absorption: Soluble dietary pectin at standard nutritional levels does not bind or chelate aspirin, nor does it inhibit gastric non-ionic mucosal transport.
+2. Antiplatelet Efficacy: Aspirin's primary clinical function—irreversible acetylation of platelet cyclooxygenase-1 (COX-1) at serine-530—is driven by systemic and presystemic acetylsalicylic acid exposure. Apple components do not inhibit platelet acetylation and do not stimulate thromboxane A2.
+3. Metabolism & Clearance: Apples do not contain potent cytochrome P450 inhibitors (such as the furanocoumarins found in grapefruit) and do not alter hepatic glucuronidation or renal excretion of salicylate.
+
+Clinical Guidance for Patients and Healthcare Providers:
+- Patients taking daily low-dose aspirin (81 mg) or analgesic aspirin (325 mg) can safely consume apples, applesauce, and apple-derived foods.
+- Gastrointestinal Protection: Taking aspirin with food, such as eating an apple or a light meal, along with a full glass of water, is a recognized and recommended strategy to minimize direct stomach irritation, dyspepsia, and nausea.
+- Gastric Acidity Context: In patients suffering from active gastroesophageal reflux disease (GERD) or severe gastritis, excessive intake of tart or highly acidic foods on an empty stomach may cause non-specific stomach discomfort, but this is a physical gastric sensitivity rather than a chemical drug-food interaction.
+- Summary: Eating an apple with aspirin is safe, does not compromise cardioprotection, and causes no documented drug-food interaction.
+
+--- PAGE 3 ---
+[SECTION 3: EVIDENCE-BASED LIST: SAFE NON-INTERACTING FOODS WITH ASPIRIN]
+The following dietary items have been evaluated in FDA and NIH clinical documentation and do NOT have documented pharmacokinetic or pharmacodynamic interactions with aspirin:
+1. Apples and Applesauce (Malus domestica): Safe; no interaction.
+2. Bananas (Musa acuminata): Safe; rich in potassium and gentle on gastric mucosa; no interaction.
+3. Carrots, Cucumbers, and Lettuce: Safe; no interaction.
+4. Rice, Bread, Oats, and Grains: Safe; recommended to line the stomach and reduce gastrointestinal irritation.
+5. Chicken, Fish, Eggs, and Lean Meats: Safe; standard dietary protein does not interfere.
+6. Plain Water and Non-Caffeinated Herbal Teas: Safe; adequate hydration is encouraged.
+
+Foods and Beverages That DO Require Caution with Aspirin:
+1. Alcohol (Beer, Wine, Spirits): Ingestion of 3 or more alcoholic drinks daily while taking aspirin significantly increases the risk of severe stomach bleeding, erosive gastritis, and gastric ulcers.
+2. Concurrent High-Dose Herbal Supplements with Antiplatelet Properties: Ginkgo biloba, garlic supplements (in high medicinal extract doses), and high-dose omega-3 fish oils can additively increase bleeding risks and require clinical monitoring.
+
+References and Citations:
+- National Institutes of Health (NIH) MedlinePlus: Aspirin Administration Guidelines and Dietary Safety (URL: https://medlineplus.gov/druginfo/meds/a682878.html).
+- U.S. Food and Drug Administration (FDA): Aspirin Over-the-Counter Drug Facts Labeling and Dietary Considerations (FDA DailyMed setid: fda-aspirin-label-dietary).

@@ -1,0 +1,396 @@
+{
+  "Paracetamol (Panadol)": {
+    "max_dose_adult": "4000mg",
+    "max_dose_child": "60mg/kg",
+    "interactions": [
+      "Alcohol",
+      "Warfarin"
+    ],
+    "warning": "Risk of liver damage if exceeded."
+  },
+  "Ibuprofen (Brufen)": {
+    "max_dose_adult": "3200mg",
+    "max_dose_child": "40mg/kg",
+    "interactions": [
+      "Aspirin",
+      "Warfarin",
+      "Lithium"
+    ],
+    "warning": "Take with food to avoid stomach irritation."
+  },
+  "Warfarin (Coumadin)": {
+    "max_dose_adult": "Varies",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Aspirin",
+      "Ibuprofen",
+      "Antibiotics",
+      "Vitamin K"
+    ],
+    "warning": "High risk of bleeding. Regular INR monitoring required."
+  },
+  "Aspirin (Rivo)": {
+    "max_dose_adult": "4000mg",
+    "max_dose_child": "N/A (Reye Syndrome)",
+    "interactions": [
+      "Warfarin",
+      "NSAIDs",
+      "Alcohol"
+    ],
+    "warning": "Avoid in children under 16."
+  },
+  "Amoxicillin": {
+    "max_dose_adult": "3000mg",
+    "max_dose_child": "50mg/kg",
+    "interactions": [
+      "Methotrexate",
+      "Warfarin"
+    ],
+    "warning": "Take with food to reduce stomach upset."
+  },
+  "Metronidazole (Flagyl)": {
+    "max_dose_adult": "4000mg",
+    "max_dose_child": "30mg/kg",
+    "interactions": [
+      "Alcohol",
+      "Warfarin"
+    ],
+    "warning": "Avoid alcohol completely during treatment."
+  },
+  "Atorvastatin (Lipitor)": {
+    "max_dose_adult": "80mg",
+    "max_dose_child": "20mg",
+    "interactions": [
+      "Grapefruit Juice",
+      "Clarithromycin"
+    ],
+    "warning": "Report any unexplained muscle pain."
+  },
+  "Metformin (Cidophage)": {
+    "max_dose_adult": "2550mg",
+    "max_dose_child": "2000mg",
+    "interactions": [
+      "Iodinated Contrast",
+      "Alcohol"
+    ],
+    "warning": "Take with meals to avoid GI upset."
+  },
+  "Ciprofloxacin": {
+    "max_dose_adult": "1500mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Theophylline",
+      "Dairy Products"
+    ],
+    "warning": "Avoid dairy 2 hours before/after dose."
+  },
+  "Azithromycin (Zithrokan)": {
+    "max_dose_adult": "500mg",
+    "max_dose_child": "10mg/kg",
+    "interactions": [
+      "Antacids",
+      "Digoxin"
+    ],
+    "warning": "Complete the 3 or 5 day course."
+  },
+  "Clopidogrel (Plavix)": {
+    "max_dose_adult": "75mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Omeprazole",
+      "NSAIDs"
+    ],
+    "warning": "Risk of bleeding. Inform dentist."
+  },
+  "Furosemide (Lasix)": {
+    "max_dose_adult": "600mg",
+    "max_dose_child": "2mg/kg",
+    "interactions": [
+      "Gentamicin",
+      "Digoxin"
+    ],
+    "warning": "May cause low potassium; eat bananas."
+  },
+  "Simvastatin (Zocor)": {
+    "max_dose_adult": "80mg",
+    "max_dose_child": "40mg",
+    "interactions": [
+      "Amiodarone",
+      "Verapamil"
+    ],
+    "warning": "Take in the evening."
+  },
+  "Sildenafil (Viagra)": {
+    "max_dose_adult": "100mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Nitrates",
+      "Ritonavir"
+    ],
+    "warning": "Never use with nitrates (heart meds)."
+  },
+  "Gabapentin (Gaptin)": {
+    "max_dose_adult": "3600mg",
+    "max_dose_child": "50mg/kg",
+    "interactions": [
+      "Antacids",
+      "Morphine"
+    ],
+    "warning": "May cause dizziness or drowsiness."
+  },
+  "Sertraline (Lustral)": {
+    "max_dose_adult": "200mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "MAOIs",
+      "Tramadol"
+    ],
+    "warning": "Effects may take 2-4 weeks to appear."
+  },
+  "Tramadol": {
+    "max_dose_adult": "400mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "SSRIs",
+      "Benzodiazepines"
+    ],
+    "warning": "Risk of addiction and seizure."
+  },
+  "Ondansetron (Zofran)": {
+    "max_dose_adult": "24mg",
+    "max_dose_child": "0.15mg/kg",
+    "interactions": [
+      "Tramadol",
+      "Amiodarone"
+    ],
+    "warning": "Used for severe nausea/vomiting."
+  },
+  "Loperamide (Imodium)": {
+    "max_dose_adult": "16mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Quinidine",
+      "Ritonavir"
+    ],
+    "warning": "Do not exceed dose; risk of heart issues."
+  },
+  "Tamsulosin (Omnic)": {
+    "max_dose_adult": "0.8mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Warfarin",
+      "Ketoconazole"
+    ],
+    "warning": "Take 30 min after same meal daily."
+  },
+  "Bisacodyl (Dulcolax)": {
+    "max_dose_adult": "15mg",
+    "max_dose_child": "5mg",
+    "interactions": [
+      "Antacids",
+      "Milk"
+    ],
+    "warning": "Swallow whole; do not take with milk."
+  },
+  "Gliclazide (Diamicron)": {
+    "max_dose_adult": "120mg",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "NSAIDs",
+      "Alcohol"
+    ],
+    "warning": "Take with breakfast."
+  },
+  "Insulin Glargine (Lantus)": {
+    "max_dose_adult": "Varies",
+    "max_dose_child": "Varies",
+    "interactions": [
+      "Beta-blockers",
+      "Alcohol"
+    ],
+    "warning": "Inject subcutaneously at same time daily."
+  },
+  "Tetracycline (Sumycin)": {
+    "active_ingredient": "Tetracycline",
+    "drug_class": "Tetracycline Antibiotic",
+    "max_dose_adult": "2000mg",
+    "max_dose_child": "Contraindicated under 8 years",
+    "interactions": [
+      "Dairy products",
+      "Calcium supplements",
+      "Antacids",
+      "Iron"
+    ],
+    "warning": "Chelates with calcium and multivalent cations. Take on empty stomach with water."
+  },
+  "Levothyroxine (Synthroid)": {
+    "active_ingredient": "Levothyroxine Sodium (T4)",
+    "drug_class": "Thyroid Hormone",
+    "max_dose_adult": "Titrated by TSH (typically 1.6 mcg/kg/day)",
+    "max_dose_child": "Weight-based pediatric titration",
+    "interactions": [
+      "Coffee",
+      "Dietary fiber",
+      "Calcium",
+      "Iron",
+      "Soy"
+    ],
+    "warning": "Take on empty stomach with plain water at least 30-60 minutes before breakfast or coffee."
+  },
+  "Phenelzine (Nardil)": {
+    "active_ingredient": "Phenelzine",
+    "drug_class": "Monoamine Oxidase Inhibitor (MAOI)",
+    "max_dose_adult": "90mg",
+    "max_dose_child": "Not recommended",
+    "interactions": [
+      "SSRIs",
+      "SNRIs",
+      "Tyramine-rich foods",
+      "Sympathomimetics",
+      "Tramadol"
+    ],
+    "warning": "Boxed warning for fatal hypertensive crisis with tyramine and fatal serotonin syndrome with SSRIs."
+  },
+  "Nitroglycerin (Nitrostat)": {
+    "active_ingredient": "Nitroglycerin",
+    "drug_class": "Organic Nitrate / Vasodilator",
+    "max_dose_adult": "Titrated to angina relief and blood pressure",
+    "max_dose_child": "N/A",
+    "interactions": [
+      "Sildenafil",
+      "Tadalafil",
+      "PDE5 Inhibitors",
+      "Riociguat"
+    ],
+    "warning": "Absolute contraindication with PDE5 inhibitors (sildenafil). Severe fatal hypotension risk."
+  },
+  "Lisinopril (Zestril)": {
+    "active_ingredient": "Lisinopril",
+    "drug_class": "ACE Inhibitor",
+    "max_dose_adult": "40mg",
+    "max_dose_child": "Specialist dosing (0.61 mg/kg)",
+    "interactions": [
+      "Potassium supplements",
+      "Spironolactone",
+      "NSAIDs",
+      "Lithium"
+    ],
+    "warning": "Boxed warning for fetal toxicity (Category D). Severe hyperkalemia risk with potassium."
+  },
+  "Potassium Chloride (K-Dur)": {
+    "active_ingredient": "Potassium Chloride",
+    "drug_class": "Electrolyte Supplement",
+    "max_dose_adult": "Titrated to serum K+ 4.0-5.0 mEq/L",
+    "max_dose_child": "Weight-based replacement",
+    "interactions": [
+      "ACE Inhibitors",
+      "ARBs",
+      "Spironolactone",
+      "Eplerenone"
+    ],
+    "warning": "Severe hyperkalemia and cardiac arrest risk when combined with ACE inhibitors or in renal impairment."
+  },
+  "Diazepam (Valium)": {
+    "active_ingredient": "Diazepam",
+    "drug_class": "Benzodiazepine",
+    "max_dose_adult": "40mg",
+    "max_dose_child": "Weight-based pediatric dosing",
+    "interactions": [
+      "Opioids",
+      "Alcohol",
+      "CNS Depressants",
+      "CYP3A4 Inhibitors"
+    ],
+    "warning": "FDA Black Box Warning for profound sedation, respiratory depression, coma, and death with opioids."
+  },
+  "Omeprazole (Prilosec)": {
+    "active_ingredient": "Omeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "max_dose_adult": "80mg",
+    "max_dose_child": "20mg",
+    "interactions": [
+      "Clopidogrel",
+      "Methotrexate",
+      "Ketoconazole",
+      "Rilpivirine"
+    ],
+    "warning": "Inhibits CYP2C19, significantly reducing clopidogrel active metabolite and antiplatelet efficacy."
+  },
+  "Digoxin (Lanoxin)": {
+    "active_ingredient": "Digoxin",
+    "drug_class": "Cardiac Glycoside",
+    "max_dose_adult": "0.25mg (0.125mg in elderly)",
+    "max_dose_child": "Specialist pediatric titration",
+    "interactions": [
+      "Amiodarone",
+      "Furosemide",
+      "Verapamil",
+      "Quinidine",
+      "Macrolides"
+    ],
+    "warning": "Narrow therapeutic index (0.5-0.9 ng/mL). Amiodarone doubles digoxin levels via P-gp inhibition."
+  },
+  "Amiodarone (Cordarone)": {
+    "active_ingredient": "Amiodarone",
+    "drug_class": "Class III Antiarrhythmic",
+    "max_dose_adult": "Loading 800-1600mg; Maintenance 100-400mg",
+    "max_dose_child": "Specialist titration",
+    "interactions": [
+      "Digoxin",
+      "Simvastatin",
+      "Azithromycin",
+      "Warfarin",
+      "Grapefruit"
+    ],
+    "warning": "Multi-organ toxicity. Potent P-gp and CYP inhibitor. Halves digoxin clearance, causes QT prolongation."
+  },
+  "Methotrexate (Trexall)": {
+    "active_ingredient": "Methotrexate",
+    "drug_class": "Antifolate DMARD",
+    "max_dose_adult": "Rheumatoid Arthritis: 25mg ONCE WEEKLY (fatal if taken daily in error)",
+    "max_dose_child": "Specialist JIA weekly titration",
+    "interactions": [
+      "NSAIDs",
+      "Ibuprofen",
+      "Penicillins",
+      "Proton Pump Inhibitors"
+    ],
+    "warning": "Boxed warning for fatal bone marrow suppression and nephrotoxicity when co-administered with NSAIDs."
+  },
+  "Morphine (MS Contin)": {
+    "active_ingredient": "Morphine Sulfate",
+    "drug_class": "Opioid Analgesic",
+    "max_dose_adult": "Titrated to pain relief and tolerance",
+    "max_dose_child": "Specialist pediatric dosing",
+    "interactions": [
+      "Benzodiazepines",
+      "Gabapentin",
+      "Alcohol",
+      "CNS Depressants"
+    ],
+    "warning": "FDA Black Box Warning for severe respiratory depression and fatal overdose with benzodiazepines."
+  },
+  "Spironolactone (Aldactone)": {
+    "active_ingredient": "Spironolactone",
+    "drug_class": "Potassium-Sparing Diuretic / Aldosterone Antagonist",
+    "max_dose_adult": "100-200mg",
+    "max_dose_child": "Weight-based titration",
+    "interactions": [
+      "ACE Inhibitors",
+      "ARBs",
+      "Potassium Supplements",
+      "NSAIDs"
+    ],
+    "warning": "Severe hyperkalemia risk when combined with ACE inhibitors. Regular potassium and creatinine monitoring required."
+  },
+  "Loratadine (Claritin)": {
+    "active_ingredient": "Loratadine",
+    "drug_class": "Second-Generation H1 Antihistamine",
+    "max_dose_adult": "10mg",
+    "max_dose_child": "5-10mg based on weight",
+    "interactions": [
+      "Generally safe; avoid excessive alcohol"
+    ],
+    "warning": "Non-sedating antihistamine. Dose adjustment in severe hepatic or renal impairment."
+  }
+}
