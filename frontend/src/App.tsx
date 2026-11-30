@@ -84,9 +84,24 @@ function Landing({ language, setLanguage }: { language: Language; setLanguage: (
   const t = language === 'ar' ? arabic : english;
   const navigate = useNavigate();
   const reduce = useReducedMotion();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const reveal = reduce ? {} : { initial: { opacity: 0, y: 20 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: 0.2 }, transition: { duration: 0.6 } };
   return <div className="landing-page">
-    <header className="site-nav"><div className="nav-inner"><Brand /><nav className="main-links"><a href="#home">{t.home}</a><a href="#features">{t.features}</a><a href="#technology">{t.technology}</a><a href="#safety">{t.safety}</a><Link to="/pricing">{language === 'ar' ? 'الأسعار والاشتراكات' : 'Pricing & Plans'}</Link><a href="#about">{t.about}</a></nav><div className="nav-actions"><LanguageSwitch language={language} setLanguage={setLanguage} /><button className="button-primary nav-cta" onClick={() => navigate('/professionals')}>Get started <ArrowRight size={15} /></button><button className="icon-button mobile-menu" aria-label="Open menu"><Menu size={21} /></button></div></div></header>
+    <header className="site-nav"><div className="nav-inner"><Brand /><nav className="main-links"><a href="#home">{t.home}</a><a href="#features">{t.features}</a><a href="#technology">{t.technology}</a><a href="#safety">{t.safety}</a><Link to="/pricing">{language === 'ar' ? 'الأسعار والاشتراكات' : 'Pricing & Plans'}</Link><a href="#about">{t.about}</a></nav><div className="nav-actions"><LanguageSwitch language={language} setLanguage={setLanguage} /><button className="button-primary nav-cta" onClick={() => navigate('/professionals')}>Get started <ArrowRight size={15} /></button><button className="icon-button mobile-menu" aria-label="Open menu" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>{mobileMenuOpen ? <X size={21} /> : <Menu size={21} />}</button></div></div>
+    {mobileMenuOpen && (
+      <div className="mobile-nav-drawer">
+        <a href="#home" onClick={() => setMobileMenuOpen(false)}>{t.home}</a>
+        <a href="#features" onClick={() => setMobileMenuOpen(false)}>{t.features}</a>
+        <a href="#technology" onClick={() => setMobileMenuOpen(false)}>{t.technology}</a>
+        <a href="#safety" onClick={() => setMobileMenuOpen(false)}>{t.safety}</a>
+        <Link to="/pricing" onClick={() => setMobileMenuOpen(false)}>{language === 'ar' ? 'الأسعار والاشتراكات' : 'Pricing & Plans'}</Link>
+        <a href="#about" onClick={() => setMobileMenuOpen(false)}>{t.about}</a>
+        <button className="button-primary" style={{ width: '100%', marginTop: '8px' }} onClick={() => { setMobileMenuOpen(false); navigate('/professionals'); }}>
+          Get started <ArrowRight size={15} />
+        </button>
+      </div>
+    )}
+    </header>
     <main>
       <section className="landing-hero" id="home"><div className="hero-inner">
         <motion.div className="hero-copy" {...reveal}>
@@ -102,7 +117,7 @@ function Landing({ language, setLanguage }: { language: Language; setLanguage: (
           <div className="float-card float-card-bottom"><span className="float-icon green"><BookOpen size={17} /></span><span><strong>Trusted knowledge</strong><small>Official-source answers</small></span><span className="float-live">LIVE</span></div>
           <div className="molecule molecule-a" /><div className="molecule molecule-b" /><div className="molecule molecule-c" />
         </motion.div>
-      </div><div className="hero-bottom-line"><span>DESIGNED FOR CLINICAL CONFIDENCE</span><div /><span>CAIRO Â· EGYPT</span></div></section>
+      </div><div className="hero-bottom-line"><span>DESIGNED FOR CLINICAL CONFIDENCE</span><div /><span>CAIRO • EGYPT</span></div></section>
 
       <section className="portal-section section-pad" id="portals"><div className="section-shell"><motion.div className="section-heading centered" {...reveal}><span className="section-kicker">TWO PURPOSE-BUILT WORKSPACES</span><h2>{t.experience}</h2><p>{t.experienceBody}</p></motion.div>
         <div className="portal-grid">
@@ -113,11 +128,11 @@ function Landing({ language, setLanguage }: { language: Language; setLanguage: (
 
       <section className="feature-band section-pad" id="features"><div className="section-shell"><div className="feature-band-head"><div><span className="section-kicker">A CONNECTED CARE TOOLKIT</span><h2>Useful intelligence.<br /><em>Thoughtfully applied.</em></h2></div><p>One platform for structured medication review and source-grounded health information. Each tool connects to the ph.Aegis clinical backend.</p></div><div className="feature-row"><Feature icon={Pill} number="01" title="Medication safety" body="Review selected medicines against the current local interaction dataset." /><Feature icon={BrainCircuit} number="02" title="Clinical intelligence" body="Combine structured interaction evidence with a local language model report." /><Feature icon={BookOpen} number="03" title="Source-grounded answers" body="Ask questions answered from the ingested MOHP and EDA publications." /><Feature icon={QrCode} number="04" title="QR medicine lookup" body="Scan or enter a catalog code to view locally available medicine details." /></div></div></section>
 
-      <section className="technology-section section-pad" id="technology"><div className="section-shell technology-grid"><div className="technology-copy"><span className="section-kicker">AI WITH A CLEAR ROLE</span><h2>Intelligence that supports the people who care.</h2><p>ph.Aegis connects structured medication checks, local machine learning, and a source-grounded assistant. Each part has a defined job, and the clinical team stays in control.</p><div className="tech-points"><div><span><Database size={16} /></span><div><strong>Structured local references</strong><small>Medication interactions and QR records are loaded from the project datasets.</small></div></div><div><span><BrainCircuit size={16} /></span><div><strong>Local model integration</strong><small>Qwen through Ollama supports clinical report drafting and RAG answers.</small></div></div><div><span><BookOpen size={16} /></span><div><strong>Traceable knowledge</strong><small>Medical assistant responses show the retrieved document and page.</small></div></div></div></div><div className="architecture-card"><div className="architecture-head"><span className="architecture-live"><i />LOCAL PIPELINE</span><span>01 â€” 04</span></div><div className="pipeline-steps"><PipelineStep n="01" title="Clinical input" sub="Patient & medicines" /><div className="pipeline-line" /><PipelineStep n="02" title="Evidence checks" sub="Structured reference data" /><div className="pipeline-line" /><PipelineStep n="03" title="Local inference" sub="Qwen / ML model" /><div className="pipeline-line" /><PipelineStep n="04" title="Human review" sub="Clinician remains in control" /></div><div className="architecture-foot"><ShieldCheck size={17} /><span>Clinical decision support Â· Not autonomous prescribing</span></div></div></div></section>
+      <section className="technology-section section-pad" id="technology"><div className="section-shell technology-grid"><div className="technology-copy"><span className="section-kicker">AI WITH A CLEAR ROLE</span><h2>Intelligence that supports the people who care.</h2><p>ph.Aegis connects structured medication checks, local machine learning, and a source-grounded assistant. Each part has a defined job, and the clinical team stays in control.</p><div className="tech-points"><div><span><Database size={16} /></span><div><strong>Structured local references</strong><small>Medication interactions and QR records are loaded from the project datasets.</small></div></div><div><span><BrainCircuit size={16} /></span><div><strong>Local model integration</strong><small>Qwen through Ollama supports clinical report drafting and RAG answers.</small></div></div><div><span><BookOpen size={16} /></span><div><strong>Traceable knowledge</strong><small>Medical assistant responses show the retrieved document and page.</small></div></div></div></div><div className="architecture-card"><div className="architecture-head"><span className="architecture-live"><i />LOCAL PIPELINE</span><span>01 — 04</span></div><div className="pipeline-steps"><PipelineStep n="01" title="Clinical input" sub="Patient & medicines" /><div className="pipeline-line" /><PipelineStep n="02" title="Evidence checks" sub="Structured reference data" /><div className="pipeline-line" /><PipelineStep n="03" title="Local inference" sub="Qwen / ML model" /><div className="pipeline-line" /><PipelineStep n="04" title="Human review" sub="Clinician remains in control" /></div><div className="architecture-foot"><ShieldCheck size={17} /><span>Clinical decision support • Not autonomous prescribing</span></div></div></div></section>
 
       <section className="safety-section section-pad" id="safety"><div className="section-shell safety-inner"><div className="safety-icon"><ShieldAlert size={29} /></div><div><span className="section-kicker">SAFETY IS PART OF THE PRODUCT</span><h2>Built to inform. Designed to defer.</h2><p>ph.Aegis is a clinical decision-support system. It does not replace professional medical diagnosis, treatment, or advice. Medication changes and prescribing decisions belong with a licensed professional.</p></div><a href="#about" className="safety-more">Our approach <ArrowRight size={16} /></a></div></section>
     </main>
-    <footer className="site-footer" id="about"><div className="section-shell footer-inner"><div><Brand light /><p>AI-powered clinical decision support, designed in Egypt.</p></div><div className="footer-links"><a href="#features">Features</a><a href="#technology">AI technology</a><a href="#safety">Medical safety</a><button onClick={() => navigate('/general')}>Health assistant</button></div><small>Â© {new Date().getFullYear()} ph.Aegis Â· Developed by Ahmed Waleed Gad</small></div></footer>
+    <footer className="site-footer" id="about"><div className="section-shell footer-inner"><div><Brand light /><p>AI-powered clinical decision support, designed in Egypt.</p></div><div className="footer-links"><a href="#features">Features</a><a href="#technology">AI technology</a><a href="#safety">Medical safety</a><button onClick={() => navigate('/general')}>Health assistant</button></div><small>© {new Date().getFullYear()} ph.Aegis • Developed by Ahmed Waleed Gad</small></div></footer>
   </div>;
 }
 
@@ -1211,18 +1226,35 @@ function InteractionWorkspace({
         )}
 
         {/* Urgency Group 2: Timing / Spacing */}
-        <div className="rec-urgency-section">
-          <div className="rec-urgency-title urgency-timing">
-            <Clock3 size={15} />
-            Administration Timing Separations
-          </div>
-          <div className="rec-item-card border-orange">
-            Separate multivalent cation administration (calcium, dairy, antacids, iron) from fluoroquinolones (Ciprofloxacin) and tetracyclines by at least 2 to 4 hours to avoid chelation and subtherapeutic levels.
-          </div>
-          <div className="rec-item-card border-orange">
-            Take Levothyroxine on an empty stomach with a full glass of water at least 30 to 60 minutes before breakfast, coffee, or caffeinated beverages.
-          </div>
-        </div>
+        {(() => {
+          const timingNotes: string[] = [];
+          const allText = pairs.map((p) => `${p.left} ${p.right} ${p.drug_a_name} ${p.drug_b_name} ${p.mechanism}`).join(' ').toLowerCase();
+          if (allText.includes('cipro') || allText.includes('tetra') || allText.includes('doxy') || allText.includes('fluoroquinolone')) {
+            timingNotes.push('Separate multivalent cation administration (calcium, dairy, antacids, iron) from fluoroquinolones and tetracyclines by at least 2 to 4 hours to avoid chelation.');
+          }
+          if (allText.includes('thyroxine') || allText.includes('synthroid') || allText.includes('eltroxin')) {
+            timingNotes.push('Take Levothyroxine on an empty stomach with a full glass of water at least 30 to 60 minutes before breakfast, coffee, or caffeinated beverages.');
+          }
+          filteredFood.forEach((fi) => {
+            if (fi.precaution && (fi.precaution.toLowerCase().includes('hour') || fi.precaution.toLowerCase().includes('timing') || fi.precaution.toLowerCase().includes('empty stomach') || fi.precaution.toLowerCase().includes('separate'))) {
+              if (!timingNotes.includes(fi.precaution)) timingNotes.push(fi.precaution);
+            }
+          });
+          if (timingNotes.length === 0) return null;
+          return (
+            <div className="rec-urgency-section">
+              <div className="rec-urgency-title urgency-timing">
+                <Clock3 size={15} />
+                Administration Timing Separations
+              </div>
+              {timingNotes.map((note, idx) => (
+                <div className="rec-item-card border-orange" key={idx}>
+                  {note}
+                </div>
+              ))}
+            </div>
+          );
+        })()}
 
         {/* Urgency Group 3: Monitoring Protocols */}
         <div className="rec-urgency-section">
@@ -2146,7 +2178,7 @@ function PricingPage({ language, setLanguage }: { language: Language; setLanguag
   const refreshData = () => {
     setLoading(true);
     Promise.allSettled([
-      api<{ plans: SubscriptionPlan[] }>('/api/subscription/plans'),
+      api<{ plans: SubscriptionPlan[] | Record<string, SubscriptionPlan>; plans_list?: SubscriptionPlan[] }>('/api/subscription/plans'),
       api<UserSubscription>('/api/subscription/current', {
         headers: {
           'X-User-Id': category === 'pharmacist' ? 'pharmacist_user' : 'individual_user',
@@ -2154,7 +2186,12 @@ function PricingPage({ language, setLanguage }: { language: Language; setLanguag
         },
       }),
     ]).then(([plansRes, subRes]) => {
-      if (plansRes.status === 'fulfilled') setPlans(plansRes.value.plans);
+      if (plansRes.status === 'fulfilled') {
+        const val = plansRes.value;
+        const raw = val.plans_list || val.plans;
+        const list: SubscriptionPlan[] = Array.isArray(raw) ? raw : (Object.values(raw || {}) as SubscriptionPlan[]);
+        setPlans(list);
+      }
       if (subRes.status === 'fulfilled') setCurrentSub(subRes.value);
       setLoading(false);
     });
@@ -2164,8 +2201,9 @@ function PricingPage({ language, setLanguage }: { language: Language; setLanguag
     refreshData();
   }, [category]);
 
-  const filteredPlans = useMemo(() => {
-    return plans.filter((p) => p.category === category);
+  const filteredPlans = useMemo<SubscriptionPlan[]>(() => {
+    const list: SubscriptionPlan[] = Array.isArray(plans) ? plans : (Object.values(plans || {}) as SubscriptionPlan[]);
+    return list.filter((p: SubscriptionPlan) => p && p.category === category);
   }, [plans, category]);
 
   const handleSelectPlan = (plan: SubscriptionPlan) => {

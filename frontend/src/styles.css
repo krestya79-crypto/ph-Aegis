@@ -61,6 +61,47 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .button-link, .text-button { padding: 0; border: 0; background: none; color: #355a7d; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; }
 .button-link:hover, .text-button:hover { color: var(--blue); }
 .mobile-menu { display: none !important; }
+.mobile-nav-drawer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 12px 30px rgba(16,42,67,.12);
+  padding: 16px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 99;
+}
+.mobile-nav-drawer a {
+  font-size: 15px;
+  font-weight: 600;
+  color: #355a7d;
+  padding: 6px 0;
+  text-decoration: none;
+}
+.sub-metric-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 14px;
+  background: #f7fafd;
+  border: 1px solid #e1e9f0;
+  border-radius: 10px;
+}
+.sub-metric-box small {
+  display: block;
+  color: #8c9aa7;
+  font-size: 11px;
+}
+.sub-metric-box strong {
+  display: block;
+  color: #22435e;
+  font-size: 16px;
+  line-height: 1.4;
+}
 .icon-button { width: 38px; height: 38px; border: 1px solid var(--line); color: #51657a; background: #fff; border-radius: 9px; display: inline-grid; place-items: center; }
 
 .landing-hero { min-height: 628px; position: relative; background: radial-gradient(ellipse at 82% 50%, #f1f8ff 0, #f8fbff 33%, #fff 70%); }

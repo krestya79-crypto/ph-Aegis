@@ -1087,10 +1087,12 @@ def get_current_subscription():
 def get_subscription_plans():
     """List all available subscription plans, pricing in EGP, quotas, and feature matrix."""
     import subscription_engine
+    plans_dict = subscription_engine.SUBSCRIPTION_PLANS
     return jsonify({
         "status": "success",
         "currency": "EGP",
-        "plans": subscription_engine.SUBSCRIPTION_PLANS,
+        "plans": plans_dict,
+        "plans_list": list(plans_dict.values()),
         "categories": ["individual", "pharmacist"],
     }), 200
 
