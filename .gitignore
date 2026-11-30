@@ -4,7 +4,6 @@
 __pycache__/
 *.pyc
 *.pyo
-models/
 *.log
 app.log
 phaegis.log
