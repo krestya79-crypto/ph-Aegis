@@ -2351,7 +2351,7 @@ function PricingPage({ language, setLanguage }: { language: Language; setLanguag
                     </div>
 
                     <div className="plan-quota-badge">
-                      <strong>{plan.monthly_quota}</strong> AI analyses per month
+                      <strong>{plan.monthly_quota}</strong> AI {plan.monthly_quota === 1 ? 'analysis' : 'analyses'} per month
                     </div>
 
                     <ul className="plan-feature-list">

@@ -1334,6 +1334,45 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   margin-left: 4px;
 }
 
+.billing-toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  background: #e2e8f0;
+  border-radius: 24px;
+  padding: 3px;
+  gap: 3px;
+}
+.billing-toggle-pill .billing-toggle-btn {
+  width: auto !important;
+  min-width: 82px;
+  height: 32px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 20px;
+  border: none;
+  background: transparent;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.billing-toggle-pill .billing-toggle-btn.active {
+  background: #ffffff;
+  color: #0284c7;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.price-currency {
+  margin-right: 5px;
+}
+.comparison-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 16px 0;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
 /* Pricing Grid */
 .pricing-section {
   padding: 44px 20px 60px;
